@@ -1,1 +1,1 @@
-![db schema](https://github.com/enkhzayaqt/stories-capstone-project/blob/main/db-schema.png)# DB Schema
+![db schema](https://github.com/enkhzayaqt/stories-capstone-project/blob/main/assets/db-schema.png)
